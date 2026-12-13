@@ -1,0 +1,514 @@
+<!--
+  PROJECT:	Portfolio Website
+  FILE:   	home.html
+  AUTHOR:	Monika Mucha C23327076
+  DATE:   	27 Nov 2026
+-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <!--ensure touch zooming on mobile devices-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="bootstrap.bundle.js"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <!--link external css sheets-->
+    <link rel="stylesheet" href="bootstrap.css">
+    <style>
+
+@font-face {
+	font-family: Terminal;
+	src: url(Modeseven-L3n5.ttf);
+  color: black;
+}
+
+/* navigation bar style*/
+.ul{
+    list-style-type: none; 
+    display: inline-block;
+    background-color: silver;
+}
+.h1 {
+    font-size: large;
+    font-weight: 300;
+}
+
+/*style for layout*/ 
+.row{
+      padding: 1%;
+      display: flex, inline;
+    }
+
+.col{
+      background-color: grey;
+      padding: 1%;
+      display: flex, inline;
+    }
+
+/*style for text links*/ 
+a:link{
+      color:black;
+    }
+a:visited{
+      color: pink;
+    }
+a:hover {
+      color: black;
+    }
+a:active{
+      color: salmon;
+    }
+      body{
+        background-color:darkslateblue;
+        background: linear-gradient(to left, darkslateblue, rgb(11, 11, 54));
+        font-family: Terminal;
+        font-size: larger;
+        font-weight: 500;
+        color: black;
+      }
+      .hero-img{
+      border-radius: 5px;  
+      border-width: 2px; 
+      width: 100%;
+      max-width: 320px;
+      height: auto;;
+    }
+
+.container,
+.container-fluid,
+.container-xxl,
+.container-xl,
+.container-lg,
+.container-md,
+.container-sm {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 1rem;
+  width: 100%;
+  padding-right: calc(var(--bs-gutter-x) * 0.5);
+  padding-left: calc(var(--bs-gutter-x) * 0.5);
+  margin-right: auto;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between
+}
+
+button{
+ border-radius: 2px;
+ background-color: blueviolet;
+}
+
+.spanish{
+    background-color: white;
+    border-radius: 5px;
+}
+.polish{
+    background-color: white;
+    border-radius: 5px;
+}
+.german{
+
+    background-color: white;
+    border-radius: 5px;
+}
+
+  </style>
+    <title>Home Page</title>  
+  </head>
+  <body>
+   <div class="container">
+    <div class="body">
+
+    <!--navigation bar -->
+    <section id="navigation">
+<nav aria-label="navigation" class="sticky-top">
+  <ul class="nav nav-tabs nav-fill" style="background-color: silver; border-radius: 5px;">
+    <li class="nav-item">
+      <a class="nav-link" href="#top">
+        <img src="house-door-fill.svg" alt="home icon"> Home
+      </a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#intro">
+        <img src="emoji-smile.svg" alt="introduction icon"> About
+      </a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#education">
+        <img src="mortarboard-fill.svg" alt="education icon"> Education
+      </a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#experience">
+        <img src="gear.svg" alt="experience icon"> Experience
+      </a>
+    </li>
+
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" id="projectsdropdown"
+         role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: black;">
+        <img src="terminal-fill.svg" alt="projects icon"> Projects
+      </a>
+      <ul class="dropdown-menu" aria-labelledby="projectsdropdown">
+        <li><a class="dropdown-item" href="#y4project">TCP and QUIC Performance Evaluation</a></li>
+        <li><a class="dropdown-item" href="#y3project">RFID Scanner</a></li>
+        <li><a class="dropdown-item" href="#y1project">Robot Car</a></li>
+      </ul>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#skills">
+        <img src="trophy-fill.svg" alt="trophy icon"> Languages
+      </a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#interests">
+        <img src="pc-display-horizontal.svg" alt="desktop pc"> Interests
+      </a>
+    </li>
+</ul>
+</nav>
+</section>
+
+<main>
+
+<!--about me-->
+<section id="intro" class="row align-items-center g-4 my-5" style="background-color: darkslateblue; margin: 5%; border-radius: 5px;">
+  <div class="row">
+    <div class="col-12 col-md-8">
+    <h1>Hi, I’m Monika!</h1>
+    <p class="lead">
+      I’m a 4th year Cloud Computing student at TU Dublin - Tallaght!
+    </p>
+    <p>This webpage was made as a little introduction to who I am and my current endavours. Feel free to look around!</p>
+    <p> Click here for my 
+        <button type="button" data-bs-toggle="modal" data-bs-target="#contactmodal">
+        <img src="envelope-open-fill.svg" alt="envelope"> SOCIALS
+      </a>
+    </button>
+    </p>
+    <p> Click here to 
+    <button>
+        <a href="#contactform">
+            <img src="pen-fill.svg" alt="pen">GET IN TOUCH</a> 
+    </button>
+    </p>
+    
+<!--translate feature-->
+<section id="translate feature">
+<div id="google_translate_element">
+<p>You can also translate the page here: </p>
+<script>
+ function googleTranslateElementInit() {
+  new google.translate.TranslateElement(
+    { pageLanguage: "en",},
+    'google_translate_element')
+}
+</script>
+</div>
+</section>
+  </div>
+    <img src="Monika Mucha Photo.JPG" alt="portrait" class="img-fluid rounded hero-img col-12 text-md-end text-center h-100">
+  </div>
+</section>
+
+
+<!--work experience-->
+<section id="experience" style="background-color: pink; margin: 5%; border-radius: 5px;">
+<div class="accordion accordion-flush" id="workexp1">
+    <h1 class="text-center">WORK EXPERIENCE</h1>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse" aria-expanded="true" aria-controls="collapseOne">
+        IT Intern
+      </button>
+    </h2>
+    <div id="collapse" class="accordion-collapse collapse show" aria-labelledby="headingOne">
+      <div class="accordion-body">
+        <strong>Company: Automate Technnology</strong> 
+        <p>
+        Working in a team of over 20 employees. 
+        </p>
+        <p>
+        Helped with administratory duties, wrote a program monitoring client website activity, decommissioned laptops. 
+        </p> 
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header text-center id="workexp2">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Homecare Assistant
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo">
+      <div class="accordion-body">
+        <strong>Company: Mairead McCarthy</strong> 
+        <p>Taking care of a paraplegic patient, working in a team of 5 employees.
+          </p>
+          <p>
+        Daily tasks included household duties, washing and dressing the client, running errands.  
+        </p> 
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--education-->
+<!--table for education info-->
+<section id="education" class="my-4" style="background-color: lightgreen; margin: 5%; border-radius: 5px;">
+  <h1 class="text-center mb-4">EDUCATION</h1>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="row">Course</th>
+      <td scope="col">Cloud Computing</td>
+      <td scope="col">Networking Technologies</td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">NFQ LEVEL</th>
+      <td scope="col">8</td>
+      <td scope="col">7</td>
+    </tr>
+    <tr>
+      <th scope="row">YEARS ATTENDED</th>
+      <td scope="col">2026 - 2027</td>
+      <td scope="col">2023 - 2026</td>
+    </tr>
+    <tr>
+      <th scope="row">COMPLETION</th>
+      <td scope="col">NO</td>
+      <td scope="col">YES</td>
+    </tr>
+    <tr>
+      <th scope="row">GPA</th>
+      <td>3.2</td>
+      <td>3.6</td>
+    </tr>
+  </tbody>
+</table>
+  </section>
+
+<!--projects section-->
+<section id="projects" class="my-5" style="background-color: lightslategray; border-radius: 5px; padding: 1%;">
+  <h2 class="text-center mb-4">PROJECTS</h2>
+
+<section id="projects" class="my-5">
+  <article class="card shadow-sm mx-auto" style="max-width: 800px;" id="y4project">
+    <div class="ratio ratio-16x9">
+      <img src="tcpandquic.jpg" alt="tcp quic graphic">
+    </div>
+
+    <div class="card-body">
+      <p class="text-muted mb-1">Current Project</p>
+      <h3 class="card-title h4">TCP and QUIC performance evaluation</h3>
+      <p class="card-text">
+        Currently, I am working on a project comparing the performance of transport layers protocols across different metrics like delay, packet loss and latency 
+      </p>
+    </div>
+  </article>
+</section>
+
+<section id="projects" class="my-5">
+  <article class="card shadow-sm mx-auto" style="max-width: 800px;" id="y3project">
+    <div class="ratio ratio-16x9">
+    <!-- iframe element allows for embedding videos in an inline frame-->
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VL5VMOkAP5Q?si=ALhG-XNuAfxZHHnI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+</iframe>
+    </div>
+
+    <div class="card-body">
+      <p class="text-muted mb-1">Finished Project</p>
+      <h3 class="card-title h4">RFID</h3>
+      <p class="card-text">
+        For my third year project, my group built an RFID scanner that could read and reprogram an RFID tag 
+      </p>
+    </div>
+  </article>
+</section>
+
+  <article class="card shadow-sm mx-auto" style="max-width: 800px;" id="y1project">
+    <div class="ratio ratio-16x9">
+      <video controls preload="metadata" poster="robot-car-poster.jpg">
+        <source src="robot car vid.mp4" type="video/mp4">
+        It appears that your browser does not support video playback...
+      </video>
+    </div>
+
+    <div class="card-body">
+      <p class="text-muted mb-1">Finished Project</p>
+      <h3 class="card-title h4">Robot Car</h3>
+      <p class="card-text">
+        In my first year of college, I built a line-tracking robot car that could follow a track using an IR sensor 
+      </p>
+    </div>
+  </article>
+</section>
+
+  <!--skills and achievements-->
+<section id="skills" class="my-5" style="background-color: lightblue; padding: 1%; border-radius: 5px;">
+<h1 class="text-center"> LANGUAGES</h1>
+<div class="spanish" >
+<h2 class="text-center"> SPANISH </h2>
+<p>SPEECH</p>
+<div class="progress">
+  <div class="progress-bar bg-success" style="width: 90%;" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">90%</div>
+</div>
+<p>READING</p>
+<div class="progress">
+  <div class="progress-bar bg-success" style="width: 80%;" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">80%</div>
+</div>
+<p>WRITING</p>
+<div class="progress">
+  <div class="progress-bar bg-success" style="width: 75%;" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">75%</div>
+</div>
+<p>LISTENING</p>
+<div class="progress">
+  <div class="progress-bar bg-success" style="width: 90%;" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">90%</div>
+</div>
+</div>
+
+<div class="german">
+<h2 class="text-center my-4"> GERMAN </h2>
+<p class="p">SPEECH</p>
+<div class="progress">
+  <div class="progress-bar bg-warning" style="width: 35%;" role="progressbar" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100">35%</div>
+</div>
+<p class="p">READING</p>
+<div class="progress">
+  <div class="progress-bar bg-success" style="width: 70%;" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">70%</div>
+</div>
+<p class="p">WRITING</p>
+<div class="progress">
+  <div class="progress-bar bg-danger" style="width: 20%;" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100">20%</div>
+</div>
+<p class="p">LISTENING</p>
+<div class="progress">
+  <div class="progress-bar bg-success" style="width: 80%;" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">80%</div>
+</div>
+</div>
+
+<div class="polish">
+<h2 class="text-center my-4"> POLISH </h2>
+<p class="p">SPEECH</p>
+<div class="progress">
+  <div class="progress-bar bg-success" style="width: 95%;" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">95%</div>
+</div>
+<p class="p">READING</p>
+<div class="progress">
+  <div class="progress-bar bg-success" style="width: 100%;" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">100%</div>
+</div>
+<p class="p">WRITING</p>
+<div class="progress">
+  <div class="progress-bar bg-success" style="width: 95%;" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">95%</div>
+</div>
+<p class="p">LISTENING</p>
+<div class="progress">
+  <div class="progress-bar bg-success" style="width: 100%;" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">100%</div>
+</div>
+</div>
+</section>
+
+<!--interests-->
+<section id="interests" style="background-color: plum; padding: 1%; border-radius: 5px;">
+<h1 class="text-center">INTERESTS</h1>
+
+<!--hiking interest-->
+<div class="row g-4">
+<div class="col-12 col-md-8 col-lg-6">
+<div class="card h-100">
+ <img src="sun.jpg" alt="sunset in nature" class="card-img-top" style="max-width: 100%; max-height: 100%;">
+     <div class="card-body">
+    <h2 class="card-title text-center">Hiking</h2>
+    <p>
+        I have always loved nature and mountains, which led me to join a volunteering organisation, <a href="https://www.mountainmeitheal.ie/"> Mountain Meitheal</a>. 
+       </p> 
+       <p>
+        This organisation deals with environmental conservation across Ireland, with one of its branches being in Dublin/Wicklow mountains.
+  </p>
+    </div>
+</div>
+</div>
+
+<!--skyrim interest-->
+<div class="col-12 col-md-8 col-lg-6">
+<div class="card h-100">
+ <img src="alduin.jpg" alt="skyrim dragon" class="card-img-top" style="max-width: 100%; max-height: 100%;">
+     <div class="card-body">
+    <h2 class="card-title text-center">Games</h2>
+    <p>
+        I love open-world games with rich lore, beautiful graphics and breathtaking soundtracks.
+        </p>
+        <p>
+        My two favourite games of all time are Elder Scrolls and Assassin's Creed series.
+  </p>
+    </div>
+</div>
+</div>
+</div>
+</section>
+
+<!--contact form-->
+<section id="contactform" class="my-5" style="background-color: antiquewhite; padding: 1%; border-radius: 5px;">
+  <h2 class="text-center mb-4">GET IN TOUCH</h2>
+
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+      <form>
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name" name="name" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" name="email" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="phone" class="form-label">Phone</label>
+          <input type="tel" class="form-control" id="phone" name="phone">
+        </div>
+
+        <div class="mb-3">
+          <label for="msg" class="form-label">Message</label>
+          <textarea class="form-control" id="msg" name="msg" rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-secondary">Submit</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!--modal-->
+<div class="modal" tabindex="-1" id="contactmodal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">My Socials</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="envelope-at-fill.svg" alt="mail icon">
+        <a href="mailto:youremail@example.com?subject=Saying%20hello%20from%20GFG">My Email</a>
+        <img src="instagram.svg" alt="instagram icon">
+        <a href="https://www.instagram.com/" alt="instagram link">My Instagram</a>
+        <img src="facebook.svg" alt="facebook icon">
+        <a href="https://www.facebook.com/" alt="facebook link">My Facebook</a>
+        <img src="linkedin.svg" alt="linkedin icon">
+        <a href="https://www.linkedin.com/?hl=ur" alt="linkedin link">My Linkedin</a>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+    </body>
+    </html>
