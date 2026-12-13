@@ -1,0 +1,50 @@
+/*
+    PROJECT:	Portfolio Website
+    FILE:   	accessible.css
+    AUTHOR:	    Monika Mucha C23327076
+    DATE:   	27 Nov 2026
+*/
+
+/* main font */
+@font-face {
+	font-family: Terminal;
+	src: url(Modeseven-L3n5.ttf);
+  color: black;
+}
+
+/* navigation bar style*/
+.ul{
+    list-style-type: none; 
+    display: inline-block;
+    background-color: silver;
+}
+.h1 {
+    font-size: large;
+    font-weight: 300;
+}
+
+/*style for layout*/ 
+.row{
+      padding: 1%;
+      display: flex, inline;
+    }
+
+.col{
+      background-color: grey;
+      padding: 1%;
+      display: flex, inline;
+    }
+
+/*style for text links*/ 
+a:link{
+      color:black;
+    }
+a:visited{
+      color: pink;
+    }
+a:hover {
+      color: black;
+    }
+a:active{
+      color: salmon;
+    }
